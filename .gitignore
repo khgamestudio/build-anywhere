@@ -1,0 +1,6 @@
+bin/
+obj/
+*.swp
+*.user
+*.suo
+.vs/

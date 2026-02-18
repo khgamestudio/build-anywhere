@@ -1,0 +1,16 @@
+{
+  "Name": "Build Anywhere",
+  "Author": "KHGames",
+  "Version": "1.0.0",
+  "Description": "Till ground and plant crops on non-farm locations like Railroad, Secret Woods, Backwoods, and Desert.",
+  "UniqueID": "khgames.BuildAnywhere",
+  "EntryDll": "BuildAnywhere.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [],
+  "Dependencies": [
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "IsRequired": false
+    }
+  ]
+}
